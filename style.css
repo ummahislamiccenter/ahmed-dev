@@ -1,0 +1,22 @@
+:root { --sky:#dff3fb; --ink:#14324a; --paper:#fff; --sun:#ffd34e; }
+* { box-sizing: border-box; }
+body { margin:0; padding:24px 16px 48px; background:var(--sky); color:var(--ink);
+  font-family:'Baloo Bhaijaan 2', Tahoma, sans-serif; line-height:1.9; }
+header, main { max-width:720px; margin:auto; }
+header { text-align:center; }
+h1 { margin:0; font-size:clamp(1.8rem, 7vw, 3rem); }
+button { font:inherit; color:inherit; cursor:pointer; border:0; }
+button:focus-visible { outline:3px solid var(--ink); outline-offset:2px; }
+#stop { background:var(--ink); color:#fff; border-radius:30px; padding:4px 22px; margin-top:10px; }
+#notice { background:#ffe3e3; border-radius:10px; padding:8px; }
+
+/* كل ركن شكله زي عمود ليه قبة */
+section { background:var(--paper); margin-top:28px; padding:20px 16px;
+  border-radius:120px 120px 18px 18px; border-bottom:10px solid var(--color); }
+h2 { margin:8px 0 12px; text-align:center; font-size:1.6rem; }
+h2 span { display:block; font-size:3rem; }
+.say { display:block; width:100%; text-align:right; font-size:1.25rem;
+  background:var(--sky); border-radius:14px; padding:10px 16px; margin-top:10px; }
+.say:hover { filter:brightness(.96); }
+.say.speaking { background:var(--sun); }
+.hadith { text-align:center; background:var(--paper); }
